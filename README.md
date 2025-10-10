@@ -8,7 +8,7 @@ This code example has a three project structure: CM33 secure, CM33 non-secure, a
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-psoc-edge-pwm-dt)
 
-[Provide feedback on this code example.](https://cypress.co1.qualtrics.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyMzg3NjUiLCJTcGVjIE51bWJlciI6IjAwMi0zODc2NSIsIkRvYyBUaXRsZSI6IlBTT0MmdHJhZGU7IEVkZ2UgTUNVOiBQV00gZGVhZC10aW1lIiwicmlkIjoiYWR2YWl0IGppdGVuZHJhIG5lcmxpa2FyIiwiRG9jIHZlcnNpb24iOiIyLjAuMCIsIkRvYyBMYW5ndWFnZSI6IkVuZ2xpc2giLCJEb2MgRGl2aXNpb24iOiJNQ0QiLCJEb2MgQlUiOiJJQ1ciLCJEb2MgRmFtaWx5IjoiUFNPQyJ9)
+[Provide feedback on this code example.](https://cypress.co1.qualtrics.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyMzg3NjUiLCJTcGVjIE51bWJlciI6IjAwMi0zODc2NSIsIkRvYyBUaXRsZSI6IlBTT0MmdHJhZGU7IEVkZ2UgTUNVOiBQV00gZGVhZC10aW1lIiwicmlkIjoiYWR2YWl0IGppdGVuZHJhIG5lcmxpa2FyIiwiRG9jIHZlcnNpb24iOiIyLjAuMSIsIkRvYyBMYW5ndWFnZSI6IkVuZ2xpc2giLCJEb2MgRGl2aXNpb24iOiJNQ0QiLCJEb2MgQlUiOiJJQ1ciLCJEb2MgRmFtaWx5IjoiUFNPQyJ9)
 
 See the [Design and implementation](docs/design_and_implementation.md) for the functional description of this code example.
 
@@ -61,7 +61,12 @@ See [Using the code example](docs/using_the_code_example.md) for instructions on
 
 2. After programming, the application starts automatically
 
-3. Use the Logic Analyzer to observe the PWM output wave. Connect the PWM_LINE_PIN, PWM_LINE_COMPL_PIN, and GND lines of the hardware board to the Logic Analyzer
+3. Use the Logic Analyzer to observe the PWM output wave. Connect the PWM_LINE_PIN, PWM_LINE_COMPL_PIN, and GND lines of the hardware board to the Logic Analyzer. The pins used in this code example are as follows:
+
+   Pin     | Jumper | Description
+   ------- | ------ | -------------
+   CYBSP_SERIAL_INT_0 (P9_0) | J14 | PWM line
+   CYBSP_SERIAL_INT_2 (P9_2) | J14 | PWM complimentary line 
 
    **Figure 1. PWM output wave**
 
@@ -94,7 +99,8 @@ Document title: *CE238765* – *PSOC&trade; Edge MCU: PWM dead-time*
  Version | Description of change
  ------- | ---------------------
  1.x.0   | New code example <br> Early access release
- 2.0.0   | GitHub release 
+ 2.0.0   | GitHub release
+ 2.0.1   | README improvements
 <br>
 
 
